@@ -1,0 +1,63 @@
+# Python cache / compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE / editor configs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+*.out
+
+# Testing / coverage
+.coverage
+htmlcov/
+.tox/
+pytest_cache/
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Mypy / linting / type checking
+.mypy_cache/
+.pytype/
+.dmypy.json
+dmypy.json
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Docker
+docker-compose.override.yml
+*.pid
+
+# Database (if local files exist)
+*.sqlite3
+*.db
+
+# Node stuff (if using frontend inside repo)
+node_modules/
